@@ -4,7 +4,7 @@ A simple RESTful Task Manager API built with Django and Django REST Framework. I
 
 ### Installation
 
-1. Create and activate a virtual environment (optional but recommended).
+1. Create and activate a virtual environment.
 2. Install dependencies:
 
 ```bash
